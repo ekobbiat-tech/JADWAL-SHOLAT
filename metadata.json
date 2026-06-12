@@ -1,0 +1,6 @@
+{
+  "name": "Jadwal Salat Digital",
+  "description": "Aplikasi Jadwal Salat Digital Masjid Baitul Muttaqin dengan penunjuk waktu sholat, iqamah, hitung mundur, jam analog, adzan, dan running text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
